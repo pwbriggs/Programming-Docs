@@ -5,13 +5,13 @@
     "preview": "vitepress preview site"
   },
   "dependencies": {
-    "vitepress": "^2.0.0-alpha.19"
+    "vitepress": "^2.0.0-alpha.21"
   },
   "packageManager": "pnpm@12.31.0",
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "24",
+      "version": "24.24.0",
       "onFail": "download"
     }
   },
